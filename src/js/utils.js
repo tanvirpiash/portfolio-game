@@ -6,7 +6,10 @@ export const displayDialogue = async (text, onDisplayEnd) => {
    let intervalRef;
    try {
       const contents = await (await fetch(`./content/${text}.md`)).text();
-      const html = marked.parse(contents);
+      // Open links in a new tab so visitors don't leave the game.
+      const html = marked
+         .parse(contents)
+         .replaceAll('<a href="http', '<a target="_blank" rel="noopener noreferrer" href="http');
       let index = 0;
       let currentText = '';
       intervalRef = setInterval(() => {

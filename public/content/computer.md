@@ -1,1 +1,26 @@
-## hello from computer
+## Projects
+
+### [Innflow](https://innflow-roan.vercel.app)
+Multi-tenant hotel management SaaS: reservations, front office, housekeeping, restaurant, banquet, inventory, accounting and reports.
+
+*Next.js 16, React 19, TypeScript, tRPC, Better Auth, PostgreSQL (PGlite), Drizzle ORM, TanStack Query, Tailwind CSS, Bun, Docker*
+
+### [Scoutly](https://github.com/tanvirpiash/scoutly)
+Lead-referral admin panel: agents refer real-estate leads, admins verify them and pay referral fees, bonuses and cash payouts. [Live demo](https://scoutly-two-iota.vercel.app)
+
+*Next.js 16, tRPC, Drizzle ORM, Neon Postgres, Better Auth, Vercel Blob, Web Push, Valibot*
+
+### [Ticketing System](https://github.com/tanvirpiash/ticketing-system)
+Complaint and incident management: route tickets to teams, assign tasks, keep notes and attachments, track resolution. [Live demo](https://ticketing-system-nine.vercel.app)
+
+*Next.js 16, React 19, tRPC, Drizzle ORM, Neon Postgres, Better Auth, TanStack Table, Zod, Bun*
+
+### [Fern Wallet](https://github.com/tanvirpiash/fern-wallet)
+Personal finance app for Android: accounts, budgets, loans, reports, CSV import and Google Drive backup.
+
+*React Native, Expo, SQLite, TanStack Query, Zustand, TypeScript, Vitest*
+
+### [Wearables Companion App](https://github.com/tanvirpiash/rea-qcy-app)
+Android app for a smartwatch and earbuds over Bluetooth: health data, notification forwarding and a watch-face builder.
+
+*React Native, Expo, Bluetooth (BLE), Kotlin, SQLite*
