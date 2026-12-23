@@ -2,13 +2,56 @@
 <html lang="en">
    <head>
       <meta charset="UTF-8" />
-      <link rel="icon" type="image/svg+xml" href="/vite.svg" />
       <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-      <title>Vite App</title>
+      <title>Md. Tanvir Ahmed · Portfolio Game</title>
+      <meta
+         name="description"
+         content="Walk around a pixel-art room to explore the work of Md. Tanvir Ahmed, a full-stack software engineer: projects, experience, résumé and how to get in touch."
+      />
+      <meta name="author" content="Md. Tanvir Ahmed" />
+      <meta name="theme-color" content="#311047" />
+      <link rel="canonical" href="https://portfolio-game-lovat.vercel.app/" />
+
+      <!-- Icons: the game's own character -->
+      <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png" />
+      <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+
+      <!-- Link previews (LinkedIn, Facebook, WhatsApp, Slack, …) -->
+      <meta property="og:type" content="website" />
+      <meta property="og:site_name" content="Md. Tanvir Ahmed" />
+      <meta property="og:url" content="https://portfolio-game-lovat.vercel.app/" />
+      <meta property="og:title" content="Md. Tanvir Ahmed · Portfolio Game" />
+      <meta
+         property="og:description"
+         content="A pixel-art portfolio you play: walk around the room to find projects, experience, the résumé and contact details."
+      />
+      <meta property="og:image" content="https://portfolio-game-lovat.vercel.app/og-image.png" />
+      <meta property="og:image:width" content="1200" />
+      <meta property="og:image:height" content="630" />
+      <meta property="og:image:alt" content="A pixel-art apartment with the player character standing at the door." />
+
+      <!-- X / Twitter -->
+      <meta name="twitter:card" content="summary_large_image" />
+      <meta name="twitter:title" content="Md. Tanvir Ahmed · Portfolio Game" />
+      <meta
+         name="twitter:description"
+         content="A pixel-art portfolio you play: walk around the room to find projects, experience, the résumé and contact details."
+      />
+      <meta name="twitter:image" content="https://portfolio-game-lovat.vercel.app/og-image.png" />
+      <meta name="twitter:image:alt" content="A pixel-art apartment with the player character standing at the door." />
       <link rel="stylesheet" href="./src/styles/style.css" />
    </head>
-   <body class="h-screen w-screen overflow-hidden">
+   <!-- The game's background colour inline, so the page is never white (even before CSS or WebGL). -->
+   <body class="h-screen w-screen overflow-hidden" style="background: #311047">
       <div id="app" class="h-full w-full relative">
+         <!-- Shown when the browser can't run (or keeps dropping) the game's WebGL graphics. -->
+         <div
+            id="gl-error"
+            class="hidden absolute inset-0 z-10 flex flex-col items-center justify-center gap-4 p-6 text-center text-amber-100"
+         >
+            <p data-message>Your browser couldn’t start the game’s graphics.</p>
+            <button class="rounded-sm bg-amber-100 px-6 py-2 text-[#311047]">Reload the game</button>
+         </div>
          <div id="ui">
             <p
                class="absolute top-[1vh] left-[5%] flex flex-col text-amber-100 select-none"
@@ -20,9 +63,10 @@
                   class="absolute flex flex-col w-[80vw] right-[10%] left-[10%] bottom-[2vh] min-h-[10vh] bg-white rounded-sm outline-1 p-[1rem] [word-spacing:0.2rem] drop-shadow-sm select-none max-h-[50vh] overflow-y-auto"
                >
                   <div id="dialogue"></div>
+                  <!-- A real button (game colours, right-aligned), not text that blends into the content. -->
                   <button
                      id="close"
-                     class="sticky bottom-0 border-none rounded-sm p-[1rem] flex justify-end items-center"
+                     class="sticky bottom-0 mt-4 self-end cursor-pointer rounded-sm border-none bg-[#311047] px-6 py-1 text-amber-100 shadow-md transition-colors hover:bg-[#4b1a6b] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#311047]"
                   >
                      Close
                   </button>
