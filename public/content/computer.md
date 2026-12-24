@@ -10,6 +10,11 @@ Lead-referral admin panel: agents refer real-estate leads, admins verify them an
 
 *Next.js 16, tRPC, Drizzle ORM, Neon Postgres, Better Auth, Vercel Blob, Web Push, Valibot*
 
+### [IPTSP Console](https://github.com/tanvirpiash/iptsp)
+Telephony operations console: recharge requests from initiation to approval with VAT and ledger, plus the BTRC call reports with Excel exports. [Live demo](https://iptsp-psi.vercel.app)
+
+*Next.js 16, React 19, tRPC, Drizzle ORM, Neon Postgres, Better Auth, TanStack Table, Zod, Bun*
+
 ### [Ticketing System](https://github.com/tanvirpiash/ticketing-system)
 Complaint and incident management: route tickets to teams, assign tasks, keep notes and attachments, track resolution. [Live demo](https://ticketing-system-nine.vercel.app)
 
