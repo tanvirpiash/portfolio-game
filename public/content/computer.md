@@ -10,6 +10,11 @@ Lead-referral admin panel: agents refer real-estate leads, admins verify them an
 
 *Next.js 16, tRPC, Drizzle ORM, Neon Postgres, Better Auth, Vercel Blob, Web Push, Valibot*
 
+### [Log Monitor](https://github.com/tanvirpiash/log-monitor)
+Live monitoring for a fibre (GPON / EPON) network: OLTs, PON ports and ~10,000 customer ONUs, with alarms raised and cleared automatically. Live updates stream over Server-Sent Events. [Live demo](https://log-monitor.vercel.app)
+
+*Next.js 16, React 19, tRPC (SSE), Drizzle ORM, Neon Postgres, Better Auth, TanStack Charts, Bun*
+
 ### [IPTSP Console](https://github.com/tanvirpiash/iptsp)
 Telephony operations console: recharge requests from initiation to approval with VAT and ledger, plus the BTRC call reports with Excel exports. [Live demo](https://iptsp-psi.vercel.app)
 
