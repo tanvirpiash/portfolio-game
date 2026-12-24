@@ -20,10 +20,20 @@ Telephony operations console: recharge requests from initiation to approval with
 
 *Next.js 16, React 19, tRPC, Drizzle ORM, Neon Postgres, Better Auth, TanStack Table, Zod, Bun*
 
+### [HRIS](https://github.com/tanvirpiash/hris)
+Multi-tenant HR system: employee profiles, attendance, leave and approvals, payroll with PDF payslips, salary loans and advances, reports and an org chart. Company data is isolated by Postgres row-level security. [Live demo](https://hris-mu-ten.vercel.app)
+
+*Next.js 16, React 19, tRPC, Drizzle ORM, Neon Postgres, Better Auth, TanStack Charts, Bun*
+
 ### [Ticketing System](https://github.com/tanvirpiash/ticketing-system)
 Complaint and incident management: route tickets to teams, assign tasks, keep notes and attachments, track resolution. [Live demo](https://ticketing-system-nine.vercel.app)
 
 *Next.js 16, React 19, tRPC, Drizzle ORM, Neon Postgres, Better Auth, TanStack Table, Zod, Bun*
+
+### [Agent Browser](https://github.com/tanvirpiash/agent-browser)
+Lets any AI agent CLI (OpenCode, Codex, Gemini CLI and others) control your real browser with any model, as a shell command or an MCP server.
+
+*JavaScript, Chrome Extensions, MCP, WebSocket, Bun*
 
 ### [Fern Wallet](https://github.com/tanvirpiash/fern-wallet)
 Personal finance app for Android: accounts, budgets, loans, reports, CSV import and Google Drive backup.
